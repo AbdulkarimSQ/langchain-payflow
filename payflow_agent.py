@@ -7,7 +7,7 @@ from langchain.tools import tool
 from langchain.agents import initialize_agent, AgentType
 from langchain.prompts import ChatPromptTemplate
 
-os.environ["GOOGLE_API_KEY"] = "AIzaSyDDFq1XdWTTAVb_K5KnFdkiEzQqa89ukLY"
+os.environ["GOOGLE_API_KEY"] = "YOUR_APIKEY"
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash-lite")
 
 users = {
